@@ -33,11 +33,6 @@
 | Swagger (OpenAPI 3.0) | документация API |
 | Postman | тестирование API |
 
-## Схема базы данных
-
-Концептуальная схема уровня ключей:
-
-![Схема БД](docs/db-schema.png)
 
 ## Установка
 
@@ -103,23 +98,11 @@ curl http://localhost:6868/api/lessons/1/subjectname
 
 <http://localhost:6868/api-docs>
 
-## Вклад
 
-1. Создайте форк репозитория.
-2. Создайте ветку для новой функциональности (`git checkout -b feature/new`).
-3. Внесите изменения и сделайте коммит (`git commit -am "add feature"`).
-4. Отправьте ветку (`git push origin feature/new`) и откройте pull request.
-
-## Лицензия
-
-Проект распространяется по лицензии **MIT**.
 
 ## Контакты
 
-Ламаш Александра, группа И-3-25 — e-mail: lamash@example.com,
-GitHub: [lamash-a](https://github.com/lamash-a)
+Ламаш Александра, группа И-3-25 — e-mail: lamashalexandra92@gmail.com,
+GitHub: https://github.com/Everlyww376w
 
-## Благодарности
 
-Проект создан на основе учебного шаблона `bezkoder` (Node.js + Express +
-Sequelize + PostgreSQL) и методических указаний по дисциплине «Базы данных».
